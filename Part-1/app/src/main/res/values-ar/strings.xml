@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">مدير الميزانية الذكي</string>
+
+    <!-- Main Screen -->
+    <string name="main_title">مدير الميزانية الذكي</string>
+    <string name="main_subtitle">رفيقك الشخصي لإدارة أموالك</string>
+    <string name="available_balance">الرصيد المتاح</string>
+    <string name="total_income">إجمالي الدخل</string>
+    <string name="total_expenses">إجمالي المصروفات</string>
+    <string name="remaining_budget">الميزانية المتبقية</string>
+    <string name="create_budget">إنشاء ميزانية</string>
+    <string name="salary_distribution">توزيع الراتب</string>
+    <string name="add_expense">إضافة مصروف</string>
+    <string name="dashboard">لوحة التحكم</string>
+    <string name="settings">الإعدادات</string>
+    <string name="financial_summary">الملخص المالي</string>
+    <string name="quick_actions">الإجراءات السريعة</string>
+
+    <!-- Balance Displays -->
+    <string name="available_balance_display">الرصيد المتاح\nSAR 0.00</string>
+    <string name="total_income_display">إجمالي الدخل\nSAR 0.00</string>
+    <string name="total_expenses_display">إجمالي المصروفات\nSAR 0.00</string>
+    <string name="remaining_budget_display">الميزانية المتبقية\nSAR 0.00</string>
+
+    <!-- Budget Creation -->
+    <string name="budget_title">إنشاء ميزانية</string>
+    <string name="monthly_income">الدخل الشهري</string>
+    <string name="monthly_income_sar">الدخل الشهري (ريال سعودي)</string>
+    <string name="monthly_income_hint">يرجى إدخال الدخل الشهري</string>
+    <string name="month">الشهر</string>
+    <string name="month_hint">يرجى إدخال الشهر (مثال: ديسمبر)</string>
+    <string name="categories">الفئات</string>
+    <string name="food">الطعام</string>
+    <string name="transportation">المواصلات</string>
+    <string name="bills">الفواتير</string>
+    <string name="education">التعليم</string>
+    <string name="health">الصحة</string>
+    <string name="entertainment">الترفيه</string>
+    <string name="savings">الادخار</string>
+    <string name="save_budget">حفظ الميزانية</string>
+    <string name="choose_categories_hint">يرجى اختيار الفئات المراد إضافتها إلى الميزانية</string>
+
+    <!-- Salary Distribution -->
+    <string name="distribution_title">توزيع الراتب</string>
+    <string name="distribution_subtitle">نظّم راتبك ووزّعه بما يتناسب مع أهدافك المالية</string>
+    <string name="distribution_method">طريقة التوزيع</string>
+    <string name="percentage">نسبة مئوية</string>
+    <string name="fixed_amount">مبلغ ثابت</string>
+    <string name="save_distribution">حفظ التوزيع</string>
+    <string name="monthly_income_display">الدخل الشهري: 10000 ريال</string>
+    <string name="monthly_income_label">الدخل الشهري</string>
+    <string name="select_distribution_method">يرجى اختيار طريقة التوزيع</string>
+    <string name="percentage_option">التوزيع بالنسبة المئوية (%)</string>
+    <string name="fixed_amount_option">التوزيع بمبلغ ثابت (ريال)</string>
+    <string name="budget_categories">توزيع الميزانية حسب الفئات</string>
+    <string name="enter_percentage_or_amount">يرجى إدخال النسبة أو المبلغ</string>
+    <string name="distribution_method_hint">اختر النسبة المئوية أو المبلغ الثابت لكل فئة</string>
+    <string name="categories_distribution_hint">يرجى إدخال قيمة لكل فئة، ويمكن ترك الفئات غير المطلوبة فارغة</string>
+
+    <!-- Salary Distribution Messages -->
+    <string name="select_distribution_method_message">يرجى اختيار طريقة التوزيع</string>
+    <string name="enter_valid_number">يرجى إدخال رقم صحيح</string>
+    <string name="enter_positive_value">يرجى إدخال قيمة موجبة</string>
+    <string name="enter_at_least_one_value">يرجى إدخال قيمة واحدة على الأقل</string>
+    <string name="total_percentage_exceeded">لا يمكن أن يتجاوز مجموع النسب 100%</string>
+    <string name="percentage_distribution_saved">تم حفظ توزيع النسبة المئوية: %1$s%%</string>
+    <string name="fixed_distribution_saved">تم حفظ توزيع المبلغ الثابت: %1$s ريال</string>
+
+    <!-- Expense -->
+    <string name="expense_title">إضافة مصروف</string>
+    <string name="expense_amount">مبلغ المصروف</string>
+    <string name="expense_category">فئة المصروف</string>
+    <string name="expense_date">تاريخ المصروف</string>
+    <string name="expense_description">وصف المصروف</string>
+    <string name="expense_location">موقع المصروف</string>
+    <string name="save_expense">حفظ المصروف</string>
+
+    <!-- Expense Page -->
+    <string name="expense_page_title">إضافة مصروف جديد</string>
+    <string name="expense_page_subtitle">سجّل مصروفاتك وتابع تفاصيل إنفاقك</string>
+    <string name="expense_amount_label">مبلغ المصروف (ريال سعودي)</string>
+    <string name="expense_amount_hint">يرجى إدخال مبلغ المصروف</string>
+    <string name="expense_category_label">فئة المصروف</string>
+    <string name="expense_date_label">تاريخ المصروف</string>
+    <string name="expense_date_hint">يرجى اختيار تاريخ المصروف</string>
+    <string name="expense_description_label">الوصف</string>
+    <string name="expense_description_hint">يرجى إدخال وصف المصروف</string>
+    <string name="expense_location_label">الموقع (اختياري)</string>
+    <string name="expense_location_hint">يرجى إدخال موقع المصروف</string>
+
+    <!-- Expense Messages -->
+    <string name="enter_expense_amount">يرجى إدخال مبلغ المصروف</string>
+    <string name="amount_must_be_positive">يجب أن يكون المبلغ أكبر من صفر</string>
+    <string name="select_expense_date">يرجى اختيار تاريخ المصروف</string>
+    <string name="enter_expense_description">يرجى إدخال وصف المصروف</string>
+    <string name="expense_saved_summary">تم حفظ المصروف بنجاح!\nالمبلغ: %1$s ريال\nالفئة: %2$s</string>
+
+    <!-- Expense Categories -->
+    <string-array name="expense_categories">
+        <item>الطعام</item>
+        <item>المواصلات</item>
+        <item>الفواتير</item>
+        <item>التعليم</item>
+        <item>الصحة</item>
+        <item>الترفيه</item>
+        <item>الادخار</item>
+    </string-array>
+
+
+
+    <!-- Dashboard -->
+    <string name="dashboard_page_title">لوحة التحكم</string>
+    <string name="dashboard_overview">نظرة عامة</string>
+    <string name="dashboard_income">الدخل</string>
+    <string name="dashboard_expenses">المصروفات</string>
+    <string name="dashboard_budget_analysis">تحليل الميزانية</string>
+    <string name="dashboard_category_distribution">توزيع الفئات</string>
+
+    <string name="dashboard_current_balance">الرصيد الحالي</string>
+    <string name="dashboard_current_balance_initial">10000.00 ريال</string>
+    <string name="dashboard_current_balance_value">%1$s ريال</string>
+
+    <string name="dashboard_total_income_initial">إجمالي الدخل: 10000 ريال</string>
+    <string name="dashboard_total_income_value">إجمالي الدخل: %1$s ريال</string>
+
+    <string name="dashboard_total_expenses_initial">إجمالي المصروفات: 0 ريال</string>
+    <string name="dashboard_total_expenses_value">إجمالي المصروفات: %1$s ريال</string>
+
+    <string name="dashboard_remaining_budget_initial">الميزانية المتبقية: 10000 ريال</string>
+    <string name="dashboard_remaining_budget_value">الميزانية المتبقية: %1$s ريال</string>
+
+    <string name="dashboard_budget_progress">تقدم الميزانية</string>
+    <string name="dashboard_spent_percentage_initial">نسبة الإنفاق 0٪</string>
+    <string name="dashboard_spent_percentage">نسبة الإنفاق %1$d%%</string>
+    <string name="dashboard_spent">الإنفاق</string>
+    <string name="dashboard_categories">الفئات</string>
+
+    <string name="dashboard_recent_expenses">المصروفات الأخيرة</string>
+    <string name="dashboard_no_expenses">لم يتم تسجيل أي مصروفات حتى الآن.</string>
+
+    <string name="dashboard_savings_goals">أهداف الادخار</string>
+    <string name="dashboard_no_savings_goals">لم تتم إضافة أهداف ادخار حتى الآن.</string>
+
+    <string name="dashboard_financial_alerts">التنبيهات المالية</string>
+    <string name="dashboard_no_alerts">لا توجد تنبيهات حاليًا.</string>
+    <string name="dashboard_zero_money">0.00 ريال</string>
+
+
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="general_settings">الإعدادات العامة</string>
+    <string name="language">اللغة</string>
+    <string name="currency">العملة</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="enable_notifications">تفعيل الإشعارات</string>
+    <string name="appearance">المظهر</string>
+    <string name="dark_mode">الوضع الداكن</string>
+    <string name="account">الحساب</string>
+    <string name="about">حول التطبيق</string>
+    <string name="save_settings">حفظ الإعدادات</string>
+    <string name="settings_saved">تم حفظ الإعدادات بنجاح!</string>
+    <string name="about_message">مدير الميزانية الذكي\n\nرفيقك الشخصي لإدارة أموالك.\n\nإدارة الدخل والمصروفات وتوزيع الراتب والمدخرات.\n\nالإصدار 1.0</string>
+    <string name="ok">حسنًا</string>
+
+    <!-- Language and Currency Lists -->
+    <string-array name="languages">
+        <item>الإنجليزية</item>
+        <item>العربية</item>
+    </string-array>
+
+    <string-array name="currencies">
+        <item>SAR</item>
+        <item>USD</item>
+        <item>EUR</item>
+    </string-array>
+
+</resources>
