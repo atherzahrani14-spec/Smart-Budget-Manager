@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "723857595116",
+    "project_id": "smart-budget-manager-bf6dc",
+    "storage_bucket": "smart-budget-manager-bf6dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723857595116:android:75293f99e21c5d572ee3c9",
+        "android_client_info": {
+          "package_name": "com.example.smartbudgetmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMQ-2ws3whYlK4eJZzGYjDSxwdhKc0KsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

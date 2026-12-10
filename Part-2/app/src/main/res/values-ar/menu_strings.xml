@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_settings">الإعدادات</string>
+    <string name="menu_about">حول التطبيق</string>
+    <string name="menu_reports">التقارير</string>
+    <string name="menu_notifications">الإشعارات</string>
+    <string name="menu_login">تسجيل الدخول / إنشاء حساب</string>
+    <string name="menu_dark_mode">الوضع الداكن</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Main Theme Colors -->
+    <color name="colorPrimary">#D0BCFF</color>
+    <color name="colorOnPrimary">#381E72</color>
+    <color name="colorSecondary">#CCC2DC</color>
+
+    <!-- Background Colors -->
+    <color name="colorBackground">#14121A</color>
+    <color name="colorOnBackground">#E6E1E9</color>
+
+    <!-- Surface Colors -->
+    <color name="colorSurface">#1D1B20</color>
+    <color name="colorOnSurface">#E6E1E9</color>
+    <color name="colorSurfaceVariant">#49454F</color>
+    <color name="colorOnSurfaceVariant">#CAC4D0</color>
+
+    <!-- Other Colors -->
+    <color name="colorOutline">#938F99</color>
+    <color name="colorError">#F2B8B5</color>
+
+    <!-- Dashboard Chart Colors -->
+    <color name="chartBlue">#64B5F6</color>
+    <color name="chartOrange">#FFB74D</color>
+    <color name="chartGreen">#81C784</color>
+    <color name="chartPink">#F48FB1</color>
+    <color name="chartTeal">#4DB6AC</color>
+
+</resources>
